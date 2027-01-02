@@ -18,7 +18,7 @@ h1{font-size:30px;line-height:1.1;margin:0}
 .agg{color:var(--mut);font-size:15px;margin:0 0 22px}
 .sintesi{border-left:4px solid var(--acc);padding:10px 14px;margin:0 0 26px;background:color-mix(in srgb,var(--acc) 10%,transparent);border-radius:0 10px 10px 0;font-size:18px}
 h2{font-size:20px;margin:28px 0 6px}
-ul{padding-left:22px;margin:6px 0}li{margin:4px 0}
+ul,ol{padding-left:22px;margin:6px 0}li{margin:4px 0}
 a{color:var(--acc)}
 footer{margin-top:36px;padding-top:14px;border-top:1px solid var(--line);color:var(--mut);font-size:15px}
 </style>
@@ -26,7 +26,7 @@ footer{margin-top:36px;padding-top:14px;border-top:1px solid var(--line);color:v
 <body>
 <main>
 <header><img src="icone/icona-192.png" alt=""><h1>Informativa sulla privacy di FerroRegistro</h1></header>
-<p class="agg">Ultimo aggiornamento: 1 gennaio 2027</p>
+<p class="agg">Ultimo aggiornamento: 2 gennaio 2027</p>
 
 <p class="sintesi">FerroRegistro salva tutto solo sul tuo telefono. Non invia dati a nessuno da solo: escono solo quelli che scegli tu di passare, non ha account, pubblicità né statistiche di utilizzo.</p>
 
@@ -88,7 +88,7 @@ footer{margin-top:36px;padding-top:14px;border-top:1px solid var(--line);color:v
 <li>Chi lo riceve lo tiene sul suo telefono, col tuo nome, e può passarlo ad altri colleghi, al massimo per altri due passaggi. Può arrivare anche al creatore dell'app. Un token già passato non si può richiamare: puoi chiedere a chi lo ha di toglierlo.</li>
 </ul>
 <p><strong>Aiuta a migliorare le previsioni.</strong> È spento finché non lo accendi tu, dopo aver letto che cosa si manda, e puoi spegnerlo quando vuoi. Se lo accendi, quando dai un token al creatore dell'app gli arrivano, col tuo nome, i treni, le manovre e i camminamenti fatti da quel momento, degli ultimi 60 giorni: da dove a dove, mese e fascia della giornata, minuti programmati, previsti e veri, e quanti minuti dopo la partenza sei passato da ogni stazione. Mai il giorno, l'ora, il numero del treno, le coordinate, le note, i contatti, la retribuzione o il sonno. Puoi vedere tutto prima. Chi aveva già detto di sì con una versione di prima deve confermarlo di nuovo. Il creatore usa questi dati solo per correggere le previsioni e può analizzarli con programmi esterni, anche su Internet, ma senza il tuo nome.</p>
-<p><strong>Quanto restano.</strong> Sul telefono del creatore dell'app, 90 giorni dopo l'ultimo scambio si cancellano da soli il tuo nome e il codice del tuo telefono, e 90 giorni dopo l'arrivo i singoli viaggi. Restano solo tempi medi e ritardi tipici, senza nome. Per far cancellare prima i tuoi dati basta chiederlo a lui.</p>
+<p><strong>Quanto restano.</strong> Sul telefono del creatore dell'app, 90 giorni dopo l'ultimo scambio si cancellano da soli il tuo nome e il codice del tuo telefono, e 90 giorni dopo l'arrivo i singoli viaggi. Restano solo tempi medi e ritardi tipici, senza nome. Per far cancellare prima i tuoi dati vedi <a href="#eliminare-dati">Eliminare i tuoi dati</a>.</p>
 
 <h2>Mappa ferroviaria</h2>
 <p>La mappa è dentro l'app e funziona senza connessione. I dati della rete ferroviaria vengono da OpenStreetMap (© OpenStreetMap contributors, licenza ODbL, openstreetmap.org/copyright). Velocità massime e pendenze delle linee vengono dal registro europeo RINF dell'Agenzia dell'Unione europea per le ferrovie (ERA), licenza EUPL 1.2, e dalle quote del terreno Copernicus DEM GLO-30 (© DLR e.V. 2010-2014 e © Airbus Defence and Space GmbH 2014-2018, fornite da Unione europea ed ESA), rielaborate: sono indicative e non sostituiscono i documenti di linea.</p>
@@ -103,14 +103,32 @@ footer{margin-top:36px;padding-top:14px;border-top:1px solid var(--line);color:v
 <h2>Messaggi WhatsApp</h2>
 <p>Da questa versione l'app non prepara più messaggi WhatsApp. I contatti che avevi scritto restano solo sul telefono.</p>
 
-<h2>Cancellare i dati</h2>
-<p>Per cancellare tutto basta disinstallare l'app o cancellarne i dati dalle impostazioni di Android. Le copie e i backup in Documenti/FerroRegistro, se presenti, si cancellano a mano dalla cartella.</p>
+<h2 id="eliminare-dati">Eliminare i tuoi dati da FerroRegistro</h2>
+<p>FerroRegistro non ha account e non tiene dati su server: quasi tutto sta solo sul tuo telefono e lo cancelli tu. L'unica eccezione sono i dati che hai passato di persona, con l'NFC, al creatore dell'app.</p>
+<p><b>1. I dati sul tuo telefono</b> (turni, impostazioni, retribuzione, sonno, mappa, accordi, tempi dei treni)</p>
+<ol>
+<li>Disinstalla FerroRegistro, oppure apri Impostazioni di Android › App › FerroRegistro › Spazio di archiviazione › Cancella dati.</li>
+<li>Cancella la cartella Documenti/FerroRegistro, se c'è: contiene le copie di sicurezza.</li>
+<li>Se usi il backup automatico di Google, cancella il backup di FerroRegistro dalle impostazioni del tuo account Google.</li>
+</ol>
+<p>Dal telefono si elimina tutto subito, senza chiedere niente a nessuno.</p>
+<p><b>2. I dati che hai passato al creatore dell'app</b></p>
+<ol>
+<li>Scrivi a <a href="mailto:ferroregistro@gmail.com?subject=Eliminazione%20dati%20FerroRegistro">ferroregistro@gmail.com</a>, con oggetto «Eliminazione dati FerroRegistro».</li>
+<li>Indica il nome che hai scritto nell'app: è l'unico modo per trovare i tuoi dati.</li>
+<li>Entro 30 giorni i dati vengono cancellati e ricevi una risposta. La tua email serve solo a risponderti.</li>
+</ol>
+<p><b>Che cosa si elimina:</b> il tuo nome, il codice del tuo telefono, il token e i singoli viaggi (treni, manovre e camminamenti).</p>
+<p><b>Che cosa resta:</b> solo i tempi medi tra le stazioni e i ritardi tipici di partenza, senza il tuo nome e senza legami col tuo telefono. Non hanno una scadenza.</p>
+<p><b>Se non chiedi niente:</b> il nome e il codice del telefono si cancellano da soli 90 giorni dopo l'ultimo scambio, i singoli viaggi 90 giorni dopo l'arrivo.</p>
+<p><b>Solo una parte dei dati:</b> puoi spegnere quando vuoi «Aiuta a migliorare le previsioni» in Impostazioni › Community: il telefono cancella ciò che aveva messo da parte per il creatore.</p>
+<p>I token passati ad altri colleghi stanno sui loro telefoni: per toglierli devi chiederlo a loro.</p>
 
 <h2>Minori</h2>
 <p>L'app è pensata per lavoratori del settore ferroviario e non è rivolta ai minori.</p>
 
 <h2>Modifiche e contatti</h2>
-<p>Eventuali modifiche a questa informativa saranno pubblicate su questa pagina, con la nuova data. Per domande puoi scrivere al contatto indicato nella scheda di FerroRegistro sul Google Play Store.</p>
+<p>Eventuali modifiche a questa informativa saranno pubblicate su questa pagina, con la nuova data. Per domande scrivi a <a href="mailto:ferroregistro@gmail.com">ferroregistro@gmail.com</a>.</p>
 
 <footer>FerroRegistro</footer>
 </main>
